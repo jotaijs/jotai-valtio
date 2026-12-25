@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-25
+
+### Changed
+
+- Limit valtio peer dependency range to v2 #12
+
 ## [0.6.0] - 2024-12-20
 
 ### Changed
